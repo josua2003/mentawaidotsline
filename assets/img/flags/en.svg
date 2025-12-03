@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="60" height="30">
+  <rect width="60" height="30" fill="#012169"/>
+  <!-- white cross -->
+  <rect x="24" width="12" height="30" fill="#ffffff"/>
+  <rect y="9" width="60" height="12" fill="#ffffff"/>
+  <!-- red cross -->
+  <rect x="26" width="8" height="30" fill="#c8102e"/>
+  <rect y="11" width="60" height="8" fill="#c8102e"/>
+</svg>
